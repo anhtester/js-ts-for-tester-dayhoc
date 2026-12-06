@@ -1,0 +1,13 @@
+{
+  "name": "js-ts-for-tester",
+  "version": "1.0.0",
+  "description": "Project học JS TS cơ bản cho Tester",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Anh Tester",
+  "license": "ISC",
+  "type": "commonjs"
+}
