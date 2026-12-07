@@ -1,0 +1,92 @@
+[
+  {
+    "id": 301,
+    "company": "Công ty TNHH Dược phẩm An Khang",
+    "taxCode": "0109988776",
+    "phone": "024 3771 2233",
+    "city": "Hà Nội",
+    "isActive": true,
+    "createdAt": "2025-01-08",
+    "contacts": [
+      {
+        "name": "Hoàng Thị Yến",
+        "email": "yen.hoang@ankhang.example.com",
+        "phone": "0983 121 314",
+        "isPrimary": true
+      }
+    ]
+  },
+  {
+    "id": 302,
+    "company": "Công ty Cổ phần Vận tải Biển Đông",
+    "taxCode": "0201234567",
+    "phone": "0225 3845 678",
+    "city": "Hải Phòng",
+    "isActive": true,
+    "createdAt": "2025-04-17",
+    "contacts": [
+      {
+        "name": "Đỗ Mạnh Cường",
+        "email": "cuong.do@biendong.example.com",
+        "phone": "0904 565 758",
+        "isPrimary": true
+      },
+      {
+        "name": "Lý Thị Hồng",
+        "email": "hong.ly@biendong.example.com",
+        "phone": "0936 979 899",
+        "isPrimary": false
+      }
+    ]
+  },
+  {
+    "id": 303,
+    "company": "Công ty TNHH May mặc Thành Đạt",
+    "taxCode": "3701122445",
+    "phone": "0274 3822 456",
+    "city": "Bình Dương",
+    "isActive": false,
+    "createdAt": "2024-09-25",
+    "contacts": []
+  },
+  {
+    "id": 304,
+    "company": "Công ty TNHH Du lịch Biển Xanh",
+    "taxCode": "4201357924",
+    "phone": "0258 3527 111",
+    "city": "Khánh Hòa",
+    "isActive": true,
+    "createdAt": "2025-06-30",
+    "contacts": [
+      {
+        "name": "Mai Anh Khoa",
+        "email": "khoa.mai@bienxanh.example.com",
+        "phone": "0914 246 810",
+        "isPrimary": true
+      }
+    ]
+  },
+  {
+    "id": 305,
+    "company": "Công ty Cổ phần Nông sản Mekong",
+    "taxCode": "1801472583",
+    "phone": "0292 3761 234",
+    "city": "Cần Thơ",
+    "isActive": true,
+    "createdAt": "2025-10-05",
+    "contacts": [
+      {
+        "name": "Châu Văn Lợi",
+        "email": "loi.chau@mekongagri.example.com",
+        "phone": "0939 135 791",
+        "isPrimary": true
+      },
+      {
+        "name": "Tạ Thị Ngân",
+        "email": "ngan.ta@mekongagri.example.com",
+        "phone": "0907 864 202",
+        "isPrimary": false
+      }
+    ]
+  }
+]
