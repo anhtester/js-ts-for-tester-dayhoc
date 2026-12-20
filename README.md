@@ -27,7 +27,7 @@ cd js-ts-for-tester-dayhoc
 Chạy một file bất kỳ từ thư mục gốc:
 
 ```powershell
-node bai-01-cai-dat/hello-world.js
+node bai-02-bien-kieudulieu-toantu/01-khai-bao-bien.js
 ```
 
 ## Nội dung các bài
