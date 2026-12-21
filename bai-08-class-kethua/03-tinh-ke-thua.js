@@ -32,8 +32,8 @@ class LoginPage extends BasePage{
   }
 
   getURL(){
-    super.getURL(); //gọi hàm getURL() từ class Cha, dùng từ khoá super
-    //console.log("URL: /login"); //Thuộc class con
+    //super.getURL(); //gọi hàm getURL() từ class Cha, dùng từ khoá super
+    console.log("URL: /login"); //Thuộc class con
   }
 
 }
